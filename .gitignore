@@ -1,0 +1,10 @@
+/data/
+/outputs/
+__pycache__/
+*.py[cod]
+*.pt
+*.ckpt
+*.pkl
+.venv/
+.pytest_cache/
+.env
